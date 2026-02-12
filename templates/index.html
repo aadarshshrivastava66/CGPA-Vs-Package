@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA to Placement Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div>
+        
+        <header class="container">
+            <h1> WELCOME TO ACROPOLISH</h1>
+             
+         </header>
+    </div>
+    <main>
+    <div class="container">
+        
+        <header>
+        <h1>CGPA to Placement Predictor</h1>
+    </header>
+    <details>
+    <main>
+        <form method="post">
+            <label for="cgpa">Enter CGPA (between 0 and 10):</label>
+            <input type="text" id="cgpa" name="cgpa" placeholder="e.g., 8.5" required>
+            <button type="submit" target="_blank">Predict</button>
+        </form>
+
+    </main>
+</details>
+        {% if result %}
+        <div class="result" >
+            <h2>Prediction Result</h2>
+            <p>{{ result }}</p>
+        </div>
+        {% endif %}
+    </div>
+</main>
+</body>
+</html>
